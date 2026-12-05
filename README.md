@@ -102,3 +102,22 @@ ruff check . && mypy
 ```
 
 MIT. AndMaverick LLC.
+
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Borders and language** in the AndMaverick body of work. Whose jurisdiction, whose script, whose data.
+
+**Read:**
+
+- [The Language They Did Not Build For](https://blog.andmaverick.com/the-language-they-did-not-build-for)
+
+**Next to this:**
+
+- [nusantara](https://github.com/AndMaverick/nusantara). Southeast Asian text handling, from currency and dates to counting Vietnamese correctly.
+- [dewey.decimal](https://github.com/AndMaverick/dewey.decimal). Counting and measuring text across scripts.
+
+**The problem area behind it:** working across borders. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
